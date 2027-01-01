@@ -16,7 +16,7 @@ def load():
 
 
 def train(x, y):
-    return LogisticRegression(C=1.0, max_iter=3000).fit(x, y)
+    return LogisticRegression(max_iter=3000).fit(x, y)
 
 
 def fgsm(model, x, y, eps):
